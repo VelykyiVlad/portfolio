@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vladyslav Velykyi: Portfolio</title>
+<meta name="claude:search" content="Portfolio-Seite für Bewerbungen mit zwei Projekten: einem Demo-Online-Shop und einem System für Bewerbungen. Durchgehend dunkel in warmem Braun mit bernsteinfarbenem Licht, Name und Video oben, darunter Projekte mit großen Bildern.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Zwei eigene Projekte: ein Demo-Online-Shop und ein System für meine Bewerbungen.">
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="kopf">
+  <div class="breit">
+    <h1>Vladyslav Velykyi</h1>
+    <div class="auftakt">
+    <p class="vorstellung">Ich suche einen Ausbildungsplatz für 2027. Hier zeige ich zwei eigene Projekte: <a href="#shop">einen Demo-Online-Shop</a> und <a href="#bewerbungen">ein System für meine Bewerbungen</a>.</p>
+    <section class="video" aria-labelledby="video-titel">
+      <div class="platz">
+        <video id="film" controls playsinline preload="none" poster="img/video.webp" width="1920" height="1080" src="video/portfolio.mp4" aria-labelledby="video-titel"></video>
+        <button id="start" type="button" hidden aria-label="Video abspielen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+      </div>
+      <h2 id="video-titel">Beide Projekte im Video</h2>
+      <p>Das Video dauert drei Minuten.</p>
+    </section>
+    </div>
+  </div>
+</header>
+<main>
+  <article id="shop" class="breit projekt">
+    <h2>Tregard, ein Demo-Online-Shop</h2>
+    <figure class="gross">
+      <img src="img/shop.webp" srcset="img/shop-m.webp 1000w,img/shop.webp 2160w" sizes="(min-width:1240px) 1160px,94vw" width="2160" height="1200" alt="Startseite von Tregard: ein Schreibtisch mit Monitorständer, Organizer und Handballenauflage aus Holz">
+    </figure>
+    <div class="zwei">
+      <div>
+        <dl>
+          <dt>Aufgabe</dt>
+          <dd>Ich wollte den ganzen Weg einer Bestellung zeigen, von der Produktauswahl bis zur Bewertung. Niemand sollte dabei Daten von Hand übertragen.</dd>
+          <dt>Lösung</dt>
+          <dd>Der Kunde wählt ein Produkt und die Holzart, legt es in den Warenkorb und füllt ein kurzes Formular aus. Danach übernimmt das Programm Make: Es trägt die Bestellung in eine Tabelle ein und verschickt zwei E-Mails. Mit der ersten bestätigt der Kunde die Bestellung, mit der zweiten kann er sie bewerten.</dd>
+          <dt>Ergebnis</dt>
+          <dd>Ein Online-Shop, der am Computer, auf dem Handy und auf dem Tablet funktioniert. Jede Bestellung, Bestätigung und Bewertung steht automatisch in einer Tabelle.</dd>
+        </dl>
+        <a class="knopf" href="https://velykyivlad.github.io/tregard/">Shop ansehen</a>
+        <p class="hinweis">Tregard ist eine Demo: Es gibt keinen Verkauf und keine Zahlung. Die Produktbilder sind am Computer erstellt.</p>
+      </div>
+      <div class="paar">
+        <figure><img loading="lazy" src="img/shop-handy.webp" width="780" height="1600" alt="Der Organizer im Shop auf dem Handy, mit Auswahl der Holzart und Preis"><figcaption>Der Shop auf dem Handy</figcaption></figure>
+        <figure><img loading="lazy" src="img/make-shop.webp" width="1040" height="1360" alt="Schema in Make mit verbundenen Schritten für Bestellung, Bestätigung und Bewertung"><figcaption>Der Ablauf einer Bestellung in Make</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <article id="bewerbungen" class="projekt zweites">
+    <div class="breit">
+    <h2>Bewerbungen im Blick</h2>
+    <figure class="gross">
+      <picture><source media="(max-width:700px)" srcset="img/tabelle-m.webp" width="1100" height="873"><img loading="lazy" src="img/tabelle.webp" width="2400" height="1204" alt="Tabelle mit erfundenen Firmen, geordnet nach Ort und Beruf, mit Datum und farbigem Status"></picture>
+    </figure>
+    <div class="zwei">
+      <div>
+        <dl>
+          <dt>Aufgabe</dt>
+          <dd>Bei der Suche nach einem Ausbildungsplatz kamen schnell viele Firmen zusammen. Ich brauchte ein Werkzeug, um sie übersichtlich zu ordnen und den Kontakt nicht zu verlieren, wenn eine Firma lange nicht antwortet.</dd>
+          <dt>Lösung</dt>
+          <dd>Ich schicke einer KI den Link zur Stelle, und sie trägt die Daten in meine Tabelle ein. Make prüft die Tabelle jeden Morgen um neun Uhr. Wenn eine Firma nach sieben Tagen nicht geantwortet hat, bekomme ich eine E-Mail.</dd>
+          <dt>Ergebnis</dt>
+          <dd>Alle Firmen stehen in einer Tabelle, geordnet nach Ort, Beruf und Priorität. An das Nachfragen werde ich automatisch erinnert. Ich nutze das System für meine eigene Ausbildungssuche.</dd>
+        </dl>
+        <p class="hinweis">Auf den Bildern sind nur Demo-Daten zu sehen.</p>
+      </div>
+      <div class="stapel">
+        <figure><img loading="lazy" src="img/make-bewerbungen.webp" width="1800" height="641" alt="Drei Schritte in Make: fällige Bewerbungen suchen, Firmen sammeln, Zusammenfassung per E-Mail"><figcaption>Der Ablauf in Make</figcaption></figure>
+        <figure><img loading="lazy" src="img/erinnerung.webp" width="1649" height="370" alt="E-Mail mit zwei Firmen, die seit sieben Tagen nicht geantwortet haben"><figcaption>Die Erinnerung per E-Mail</figcaption></figure>
+      </div>
+    </div>
+    </div>
+  </article>
+
+  <section class="breit arbeit">
+    <div>
+      <h2>So habe ich gearbeitet</h2>
+      <p>Die Ideen, die Abläufe und die Organisation kommen von mir. Bei der Umsetzung habe ich mit der KI Claude gearbeitet: Sie hat nach meinen Vorgaben den Code geschrieben. Ich habe die Ergebnisse selbst geprüft und getestet und entschieden, was geändert wird.</p>
+    </div>
+    <ul>
+      <li><b>Make</b> Abläufe automatisieren</li>
+      <li><b>Google Tabellen</b> Daten sammeln und ordnen</li>
+      <li><b>Claude (KI)</b> Code und Einrichtung</li>
+      <li><b>GitHub Pages</b> Website veröffentlichen</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <div class="breit">
+    <h2>Ich freue mich auf ein Gespräch mit Ihnen.</h2>
+    <p><a class="knopf" href="mailto:Velykyi.Vladyslav1@gmail.com">E-Mail schreiben</a> <span class="adresse">Velykyi.Vladyslav1@gmail.com</span></p>
+    <p class="recht"><b>Datenschutz:</b> Verantwortlich ist Vladyslav Velykyi (E-Mail siehe oben). Diese Seite liegt bei GitHub Pages (GitHub, Inc., USA). GitHub speichert beim Aufruf Ihre IP-Adresse aus Sicherheitsgründen (Art. 6 Abs. 1 lit. f DSGVO). Die Seite setzt keine Cookies und wertet Ihr Verhalten nicht aus.</p>
+  </div>
+</footer>
+<script src="js/video.js"></script>
+</body>
+</html>
